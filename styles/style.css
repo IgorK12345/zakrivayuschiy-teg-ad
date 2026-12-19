@@ -191,6 +191,9 @@
   text-transform: uppercase;
 }
 @media (width <= 375px) {
+  .header__logo {
+    font-size: clamp(40px, 13.066vw, 49px);
+  }
   .card__label {
     inset-inline-end: 11px;
   }
